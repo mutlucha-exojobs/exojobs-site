@@ -43,7 +43,7 @@
 
 <!-- ============================== TÜRKÇE ============================== -->
 <article class="card" data-l="tr" lang="tr">
-  <p class="meta">Yürürlük tarihi: 18 Ekim 2026</p>
+  <p class="meta">Yürürlük tarihi: 26 Kasım 2026</p>
 
   <nav class="toc" aria-label="İçindekiler">
     <p>İçindekiler</p>
@@ -83,28 +83,30 @@
     <thead><tr><th>Veri</th><th>Ne için</th><th>Dayanak</th></tr></thead>
     <tbody>
       <tr><td><strong>Hesap:</strong> ad soyad, e-posta, şifre (asla düz metin olarak değil, şifreye geri çevrilemeyen bir biçimde, bcrypt ile saklanır), hesap türü (işçi/işveren), dil, kayıt ve son giriş tarihi</td><td>Hesap açmak, giriş yapmak, e-posta göndermek, uzun süre kullanılmayan hesapları silmek</td><td>(b)</td></tr>
+      <tr><td><strong>Apple ya da Google ile giriş</strong> (isteğe bağlı): bu yolu seçersen Apple'dan ya da Google'dan sana ait bir hesap kimliği, e-posta adresin ve adın bize gelir (Apple adını yalnızca ilk onayda gönderir). Apple'da "E-postamı Gizle"yi seçersen sadece Apple'ın ürettiği yönlendirme adresini görürüz. Şifreni ve kişilerini almayız; Apple ya da Google anahtarını saklamayız.</td><td>Hesap açmak ve giriş yapmak</td><td>(b)</td></tr>
       <tr><td><strong>Doğrulama kodları:</strong> kayıt ve şifre sıfırlama için e-postana gönderilen 6 haneli kodlar</td><td>E-posta adresinin senin olduğunu doğrulamak, şifreni sıfırlamak</td><td>(b), (f) güvenlik</td></tr>
-      <tr><td><strong>İşçi profili:</strong> yaş, uyruk, kimlik belgesi türü, çalışma izni ve diğer belge bilgileri, meslek ve beceriler, kaynak yöntemleri ve pozisyonları, sertifikalar (A1, VCA/SCC, EHIC vb.), iş makineleri, ehliyet sınıfları, deneyim ve iş geçmişi, diller, referans, müsaitlik, tercih edilen ülkeler, seyahat isteği</td><td>Profilini başvurduğun işverenlere göstermek; açarsan ilanına uyan işverenlerin seni bulmasını sağlamak; özgeçmiş (CV) oluşturmak</td><td>(b)</td></tr>
+      <tr><td><strong>İşçi profili:</strong> yaş, uyruk, kimlik belgesi türü, çalışma izni ve diğer belge bilgileri, meslek ve beceriler, kaynak yöntemleri, sertifikalar (A1, VCA/SCC, EHIC vb.) ve eklersen geçerlilik tarihleri, iş makineleri, ehliyet sınıfları, deneyim ve iş geçmişi, diller, referans</td><td>Profilini başvurduğun işverenlere göstermek; açarsan ilanına uyan işverenlerin seni bulmasını sağlamak; özgeçmiş (CV) oluşturmak</td><td>(b)</td></tr>
       <tr><td><strong>Profil fotoğrafı</strong> (isteğe bağlı)</td><td>Profilinde işverenlere göstermek</td><td>(a) onayın</td></tr>
       <tr><td><strong>"Profilim işverenlere görünsün" ayarı</strong></td><td>Açıksa ilanlarına uyan işverenler seni eşleşmelerde görür ve davet edebilir. Yeni hesaplarda kapalı başlar.</td><td>(a) istediğin an kapatabilirsin</td></tr>
       <tr><td><strong>Şirket profili:</strong> şirket adı, tanıtım, sektör, ülke, şehir, kuruluş yılı, web sitesi, logo</td><td>İlanlarınla birlikte işçilere göstermek</td><td>(b)</td></tr>
       <tr><td><strong>İlanlar:</strong> başlık, açıklama, yer, ücret, süre, vardiya, aranan nitelikler, konaklama, yemek, sağlanan destekler</td><td>İlanı yayınlamak ve uygun işçilere göstermek</td><td>(b)</td></tr>
-      <tr><td><strong>Başvurular:</strong> hangi ilana başvurulduğu, ön yazı, durum (gönderildi, kabul, ret, geri çekildi), tarihler; kaydedilen ilanlar ve davetler</td><td>Başvuru sürecini yürütmek</td><td>(b)</td></tr>
+      <tr><td><strong>Başvurular:</strong> hangi ilana başvurulduğu, durum (gönderildi, kabul, ret, geri çekildi), tarihler; kaydedilen ilanlar ve davetler</td><td>Başvuru sürecini yürütmek</td><td>(b)</td></tr>
       <tr><td><strong>Mesajlar:</strong> başvuru kabul edildikten sonra işveren ile işçi arasındaki yazışmalar</td><td>Mesajları iletmek. Mesajlarını okumayız; sadece şikâyet edilen bir mesajı incelemek ya da yasal bir zorunluluk olduğunda bakarız.</td><td>(b); şikâyet incelemesi (f) ve (c)</td></tr>
-      <tr><td><strong>Çalışma saatleri:</strong> vardiyalar, proje adları, notlar, ücret ve para birimi ayarları</td><td>Saatlerini ve kazancını hesaplamak. Bu bilgiler sadece sana görünür.</td><td>(b)</td></tr>
-      <tr><td><strong>Bildirimler:</strong> uygulama içi bildirimler, telefonunun bildirim anahtarı (push token), e-posta bildirimi tercihi</td><td>Yeni başvuru, mesaj, karar ve davetleri haber vermek. Telefon bildirimleri sadece telefonunda izin verirsen gönderilir. <strong>Güvenlik e-postaları</strong> (admin giriş kodu, yeni cihazdan giriş uyarısı, "şifren değiştirildi" e-postası) hesabını korumak için e-posta bildirimi tercihinden bağımsız gönderilir.</td><td>(b)</td></tr>
+      <tr><td><strong>Çalışma saatleri:</strong> vardiyalar, molalar, proje adları, notlar; saatlik, gece ve fazla mesai ücretin, sözleşme saatlerin ve para birimi. Bunlar hesabınla birlikte sunucumuzda (Frankfurt) saklanır ve sadece sana görünür.</td><td>Saatlerini ve kazancını hesaplamak</td><td>(b)</td></tr>
+      <tr><td><strong>Bildirimler:</strong> uygulama içi bildirimler, telefonunun bildirim anahtarı (push token), e-posta bildirimi tercihi</td><td>Yeni başvuru, mesaj, karar ve davetleri haber vermek. Telefon bildirimleri sadece telefonunda izin verirsen gönderilir. <strong>Güvenlik e-postaları</strong> (kayıt, şifre sıfırlama ve admin giriş kodları, yeni cihazdan giriş uyarısı, "şifren değiştirildi", "hesabın silindi", hesabına Apple ya da Google ile giriş eklenmesi, hesabın Apple ya da Google ile doğrulanıp eski şifrenin kaldırılması ve kullanılmayan hesap uyarısı) hesabını korumak için e-posta bildirimi tercihinden bağımsız gönderilir. Şu anda bunların dışında bilgilendirme e-postası göndermiyoruz.</td><td>(b)</td></tr>
       <tr><td><strong>Şikâyet ve engelleme kayıtları:</strong> kimin neyi (ilan, mesaj, kullanıcı) hangi nedenle şikâyet ettiği, isteğe bağlı not, inceleme durumu; kimin kimi engellediği</td><td>Kullanıcıları korumak, şikâyetleri incelemek, kötüye kullanımı önlemek</td><td>(f) güvenlik; (c) yasal yükümlülükler (ör. AB Dijital Hizmetler Yasası)</td></tr>
       <tr><td><strong>Güvenlik ve teknik veriler:</strong> barındırma sağlayıcısının teknik kayıtları (IP adresi, zaman, istenen adres, hata mesajları)</td><td>Hesapları korumak, saldırıları engellemek, hataları çözmek</td><td>(f)</td></tr>
       <tr><td><strong>Hız sınırı sayaçları:</strong> IP adresin ve kullanıcı kimliğin, yapılan işlem sayısıyla birlikte (ör. hatalı giriş, kod isteme, mesaj gönderme sayısı) kısa süreli sayaçlarda tutulur</td><td>Kötüye kullanımı ve kaba kuvvet saldırılarını önlemek. Sayaçlar dakikalardan en uzun 1 güne kadar sürer ve süre dolunca kendiliğinden silinir.</td><td>(f) güvenlik</td></tr>
       <tr><td><strong>Bilinen cihazlar:</strong> uygulamanın ürettiği rastgele cihaz kimliğinin özeti (kimliğin kendisi değil), cihaz modeli, işletim sistemi, ilk ve son giriş tarihi. IP adresi ve konum saklanmaz.</td><td>Hesabına yeni bir cihazdan girildiğinde seni e-postayla uyarmak. Hesabını silince silinir.</td><td>(f) güvenlik</td></tr>
       <tr><td><strong>Oturumlar:</strong> her giriş için oturum kaydı (giriş ve son kullanım tarihi, cihaz kimliğinin özeti, bu telefonun bildirim anahtarı). IP adresi ve konum saklanmaz.</td><td>Çıkış yapınca, şifre değişince ya da sıfırlanınca oturumu sunucuda da kapatmak; çıkıştan sonra telefona bildirim gitmemesi.</td><td>(f) güvenlik</td></tr>
-      <tr><td><strong>Sızdırılmış şifre kontrolü:</strong> kayıt, şifre sıfırlama ve şifre değiştirmede, şifrenin SHA-1 özetinin yalnızca ilk 5 karakteri Have I Been Pwned hizmetine (Cloudflare altyapısı üzerinden) gönderilir. Şifren, e-postan ya da hesap bilgilerin gönderilmez. Bize hiçbir şey saklanmaz.</td><td>Daha önce sızdırılmış şifrelerin kullanılmasını önlemek</td><td>(f) güvenlik</td></tr>
-      <tr><td><strong>Hata kayıtları:</strong> sunucuda oluşan hatalar Sentry'ye gönderilir. İstek içeriği, e-posta, isim, giriş anahtarı ve çerezler gönderilmez; hata metinlerindeki e-posta adresleri silinir; kullanıcı yalnızca her hata için yeni üretilen rastgele bir kimlikle işaretlenir ve hesabınla ilişkilendirilemez.</td><td>Sorunları bulmak ve düzeltmek</td><td>(f)</td></tr>
+      <tr><td><strong>Sızdırılmış şifre kontrolü:</strong> kayıt, şifre sıfırlama ve şifre değiştirmede, şifrenin SHA-1 özetinin yalnızca ilk 5 karakteri Have I Been Pwned hizmetine (Cloudflare altyapısı üzerinden) gönderilir. Şifren, e-postan ya da hesap bilgilerin gönderilmez. Bununla ilgili hiçbir şey saklamayız.</td><td>Daha önce sızdırılmış şifrelerin kullanılmasını önlemek</td><td>(f) güvenlik</td></tr>
+      <tr><td><strong>Hata ve çökme raporları:</strong> uygulamada ya da sunucuda oluşan hatalar Sentry'ye gönderilir. Uygulama raporunda hatanın teknik ayrıntısı, çökme ve donma bilgisi, telefon modeli, işletim sistemi, uygulama sürümü ve telefonunda üretilen rastgele bir kimlik bulunur; bu kimlik hesabınla ilişkilendirilmez. Adın, e-postan, mesajların, istek içerikleri, ekran görüntüsü ve ekran kaydı gönderilmez. Sunucu raporlarında her hata için yeni bir rastgele kimlik kullanılır ve hata metnindeki e-posta adresleri silinir.</td><td>Sorunları bulmak ve düzeltmek</td><td>(f)</td></tr>
       <tr><td><strong>Bize yazdığın e-postalar</strong></td><td>Sorunu çözmek, talebini yanıtlamak</td><td>(b), (c) hak talepleri</td></tr>
     </tbody>
   </table>
   </div>
   <p><strong>Sadece telefonunda kalanlar:</strong> giriş anahtarın telefonun güvenli deposunda tutulur; eve dönüş sayacı yalnızca telefonunda saklanır; CV ve çalışma raporu PDF'leri telefonunda oluşturulur. Bunlar bize gönderilmez.</p>
+  <p><strong>Ekibim (işverenler):</strong> eklediğin kişilerin adları, tarihleri ve çalışma saatleri sadece telefonunda tutulur, bize gönderilmez. Telefon yedeklemen (iCloud ya da Google) açıksa bu yedeğe girebilir. Dışa aktardığın PDF ve tabloları nereye göndereceğine sen karar verirsin. Bu kişilerin bilgilerini girerken onlara karşı sorumluluk sendedir.</p>
   <p><strong>Özel nitelikli veri istemiyoruz.</strong> Sağlık, din, siyasi görüş gibi bilgileri istemiyoruz; lütfen serbest metin alanlarına da yazma. Uyruk ve çalışma izni bilgileri, işverenin seni yasal olarak çalıştırıp çalıştıramayacağını anlaması için sorulur; hangilerini dolduracağına sen karar verirsin.</p>
   <p><strong>Otomatik karar yok.</strong> "Akıllı eşleşme", meslek, sertifika, iş makinesi ve ehliyet bilgilerine göre işverene uygun işçileri sıralayan basit bir kuraldır. İşe alma kararını her zaman işveren verir; senin hakkında hukuki sonuç doğuran otomatik bir karar alınmaz.</p>
 
@@ -125,11 +127,12 @@
       <tr><td>Render</td><td>Uygulamanın sunucusu (API)</td><td>Frankfurt, Almanya (AB)</td></tr>
       <tr><td>Cloudflare</td><td>Sunucunun önündeki ağ; uygulamanın istekleri bu ağdan geçer</td><td>Küresel ağ (ABD)</td></tr>
       <tr><td>MongoDB Atlas</td><td>Veritabanı ve günlük yedekleri</td><td>Frankfurt, Almanya (AB)</td></tr>
-      <tr><td>Sentry (Functional Software, Inc.)</td><td>Sunucu hata kayıtları</td><td>Almanya (AB); şirket ABD merkezli</td></tr>
+      <tr><td>Sentry (Functional Software, Inc.)</td><td>Uygulama ve sunucu hata/çökme raporları</td><td>Almanya (AB); şirket ABD merkezli</td></tr>
       <tr><td>Have I Been Pwned</td><td>Sızdırılmış şifre kontrolü (yalnızca şifre özetinin ilk 5 karakteri)</td><td>Cloudflare ağı üzerinden</td></tr>
-      <tr><td>Resend</td><td>E-posta gönderimi (kodlar, bildirimler, uyarılar)</td><td>ABD</td></tr>
-      <tr><td>Expo</td><td>Telefon bildirimlerinin iletilmesi</td><td>ABD</td></tr>
+      <tr><td>Resend</td><td>E-posta gönderimi (doğrulama kodları ve güvenlik e-postaları)</td><td>ABD</td></tr>
+      <tr><td>Expo</td><td>Telefon bildirimlerinin iletilmesi ve uygulama güncellemelerinin indirilmesi (güncelleme sırasında IP adresi, platform ve sürüm bilgisi Expo'ya ulaşır)</td><td>ABD</td></tr>
       <tr><td>Apple Push Notification service, Google Firebase Cloud Messaging</td><td>Bildirimin iPhone'a veya Android telefona ulaştırılması</td><td>ABD ve diğer ülkeler</td></tr>
+      <tr><td>Apple, Google</td><td>Seçersen Apple ya da Google hesabınla giriş</td><td>ABD ve diğer ülkeler</td></tr>
       <tr><td>Porkbun</td><td>@exojobs.eu e-posta adreslerimiz (bize yazdığında)</td><td>ABD</td></tr>
       <tr><td>GitHub Pages</td><td>Bu web sitesinin barındırılması</td><td>ABD</td></tr>
     </tbody>
@@ -146,12 +149,13 @@
       <tr><td>Kullanılmayan hesaplar</td><td>Son girişten 2 yıl sonra e-postayla uyarırız; 30 gün içinde giriş yapmazsan hesap ve bütün verisi silinir.</td></tr>
       <tr><td>Bildirimler</td><td>90 gün</td></tr>
       <tr><td>Reddedilen başvurular</td><td>Reddedilmeden 6 ay sonra silinir.</td></tr>
-      <tr><td>Kapanmış ilanlar</td><td>Kapanmadan 12 ay sonra; başvuruları, sohbetleri ve kaydedilmiş ilan kayıtlarıyla birlikte silinir.</td></tr>
+      <tr><td>Kapanmış ilanlar</td><td>Kapanmadan 12 ay sonra; başvuruları, sohbetleri ve kaydedilmiş ilan kayıtlarıyla birlikte silinir. Son başvuru tarihi geçen ilan kendiliğinden kapanır.</td></tr>
       <tr><td>Şikâyetler</td><td>Yapıldıktan 1 yıl sonra silinir. Hesabını silersen yaptığın şikâyetler ve iki yöndeki engeller hemen silinir; senin hakkındaki şikâyetler 1 yılı dolana kadar kalır.</td></tr>
       <tr><td>Doğrulama kodları</td><td>15 dakika; süresi dolunca kendiliğinden silinir.</td></tr>
       <tr><td>Hız sınırı sayaçları</td><td>Dakikalardan en uzun 1 güne kadar; süre dolunca kendiliğinden silinir.</td></tr>
       <tr><td>Bilinen cihazlar</td><td>Hesabını silene kadar; hesap silinince hemen silinir.</td></tr>
-      <tr><td>Oturumlar</td><td>Son kullanımdan 90 gün sonra. Çıkışta cihaz özeti ve bildirim anahtarı hemen silinir; kalan “kapandı” kaydı en geç 90 gün içinde silinir. Hesap silinince hemen.</td></tr>
+      <tr><td>Oturumlar</td><td>Son kullanımdan 90 gün sonra. Çıkışta, şifre değişince ya da sıfırlanınca ve hesap askıya alınınca cihaz özeti ve bildirim anahtarı hemen silinir; kalan “kapandı” kaydı en geç 90 gün içinde silinir. Hesap silinince hemen.</td></tr>
+      <tr><td>Apple/Google ile giriş</td><td>Hesabını silene kadar. Kullanılmış giriş anahtarlarının özeti, süresi dolunca silinir. Apple ile bağlı hesabını iPhone'dan silerken Apple onayı istenir ve uygulamanın Apple yetkisi iptal edilir.</td></tr>
       <tr><td>Hata kayıtları (Sentry)</td><td>30 gün (Sentry'nin ücretsiz planındaki süre), sonra Sentry tarafından silinir.</td></tr>
       <tr><td>Veritabanı yedekleri</td><td>Günlük yedekler MongoDB Atlas'ta (Frankfurt) 8 gün saklanır. Sildiğin veriler en geç bu sürenin sonunda yedeklerden de kalkar.</td></tr>
       <tr><td>Barındırma sağlayıcısının teknik kayıtları</td><td>Sağlayıcının kısa kayıt süresi boyunca.</td></tr>
@@ -192,7 +196,7 @@
 
 <!-- ============================== ΕΛΛΗΝΙΚΑ ============================== -->
 <article class="card" data-l="el" lang="el">
-  <p class="meta">Ημερομηνία ισχύος: 18 Οκτωβρίου 2026</p>
+  <p class="meta">Ημερομηνία ισχύος: 26 Νοεμβρίου 2026</p>
 
   <nav class="toc" aria-label="Περιεχόμενα">
     <p>Περιεχόμενα</p>
@@ -200,10 +204,10 @@
       <li><a href="#el-1">Υπεύθυνος επεξεργασίας</a></li>
       <li><a href="#el-2">Με λίγα λόγια</a></li>
       <li><a href="#el-3">Ποια δεδομένα συλλέγουμε, γιατί και με ποια νομική βάση</a></li>
-      <li><a href="#el-4">Ποιος βλέπει τα δεδομένα σας</a></li>
+      <li><a href="#el-4">Ποιος βλέπει τα δεδομένα σου</a></li>
       <li><a href="#el-5">Πάροχοι υπηρεσιών και τοποθεσία τους</a></li>
       <li><a href="#el-6">Χρόνος διατήρησης</a></li>
-      <li><a href="#el-7">Τα δικαιώματά σας</a></li>
+      <li><a href="#el-7">Τα δικαιώματά σου</a></li>
       <li><a href="#el-8">Ασφάλεια</a></li>
       <li><a href="#el-9">Όριο ηλικίας</a></li>
       <li><a href="#el-10">Ο παρών ιστότοπος</a></li>
@@ -213,58 +217,60 @@
   </nav>
 
   <h2 id="el-1">1. Υπεύθυνος επεξεργασίας</h2>
-  <p>Υπεύθυνος για την εφαρμογή ExoJobs, την έκδοσή της στο web, τον παρόντα ιστότοπο και τα προσωπικά σας δεδομένα είναι:</p>
+  <p>Υπεύθυνος για την εφαρμογή ExoJobs, την έκδοσή της στο web, τον παρόντα ιστότοπο και τα προσωπικά σου δεδομένα είναι:</p>
   <p><strong>Moutlou Chatziamet</strong><br>Κόπτερο Ιάσμου, 69200, Ελλάδα<br>Email: <a href="mailto:privacy@exojobs.eu">privacy@exojobs.eu</a></p>
   <p>Η παρούσα πολιτική ακολουθεί τον Γενικό Κανονισμό για την Προστασία Δεδομένων (ΓΚΠΔ, ΕΕ 2016/679) και τον ν. 4624/2019.</p>
 
   <h2 id="el-2">2. Με λίγα λόγια</h2>
   <ul>
     <li>Συλλέγουμε μόνο ό,τι χρειάζεται για να λειτουργεί η πλατφόρμα εργασίας.</li>
-    <li>Χωρίς διαφημίσεις, χωρίς παρακολούθηση, χωρίς εργαλεία ανάλυσης (για την καταγραφή σφαλμάτων χρησιμοποιούμε μόνο ένα εργαλείο χωρίς προσωπικά δεδομένα, ενότητα 3). Δεν πουλάμε τα δεδομένα σας και δεν τα μοιραζόμαστε για διαφημιστικούς σκοπούς.</li>
+    <li>Χωρίς διαφημίσεις, χωρίς παρακολούθηση, χωρίς εργαλεία ανάλυσης (για την καταγραφή σφαλμάτων χρησιμοποιούμε μόνο ένα εργαλείο χωρίς προσωπικά δεδομένα, ενότητα 3). Δεν πουλάμε τα δεδομένα σου και δεν τα μοιραζόμαστε για διαφημιστικούς σκοπούς.</li>
     <li>Ο διακομιστής και η βάση δεδομένων μας βρίσκονται στην ΕΕ, στη Φρανκφούρτη (Γερμανία).</li>
-    <li>Μπορείτε να διαγράψετε τον λογαριασμό σας από την εφαρμογή όποτε θέλετε· ο λογαριασμός και τα δεδομένα του διαγράφονται αμέσως.</li>
+    <li>Μπορείς να διαγράψεις τον λογαριασμό σου από την εφαρμογή όποτε θέλεις· ο λογαριασμός και τα δεδομένα του διαγράφονται αμέσως.</li>
   </ul>
 
   <h2 id="el-3">3. Ποια δεδομένα συλλέγουμε, γιατί και με ποια νομική βάση</h2>
-  <p>Για να επεξεργαστούμε ένα δεδομένο χρειαζόμαστε μία από τις νομικές βάσεις του άρθρου 6 παρ. 1 ΓΚΠΔ. Στον πίνακα τις δείχνουμε με γράμματα: <strong>(α)</strong> συγκατάθεση: μας δώσατε άδεια και μπορείτε να την ανακαλέσετε όποτε θέλετε· <strong>(β)</strong> σύμβαση: το δεδομένο χρειάζεται για να σας παρέχουμε την υπηρεσία που χρησιμοποιείτε· <strong>(γ)</strong> νομική υποχρέωση: ένας νόμος μας υποχρεώνει· <strong>(στ)</strong> έννομο συμφέρον: έχουμε έναν δικαιολογημένο σκοπό, όπως η ασφάλεια, που δεν υπερισχύει των δικαιωμάτων σας.</p>
+  <p>Για να επεξεργαστούμε ένα δεδομένο χρειαζόμαστε μία από τις νομικές βάσεις του άρθρου 6 παρ. 1 ΓΚΠΔ. Στον πίνακα τις δείχνουμε με γράμματα: <strong>(α)</strong> συγκατάθεση: μας έδωσες άδεια και μπορείς να την ανακαλέσεις όποτε θέλεις· <strong>(β)</strong> σύμβαση: το δεδομένο χρειάζεται για να σου παρέχουμε την υπηρεσία που χρησιμοποιείς· <strong>(γ)</strong> νομική υποχρέωση: ένας νόμος μας υποχρεώνει· <strong>(στ)</strong> έννομο συμφέρον: έχουμε έναν δικαιολογημένο σκοπό, όπως η ασφάλεια, που δεν υπερισχύει των δικαιωμάτων σου.</p>
   <div class="table-scroll">
   <table>
     <thead><tr><th>Δεδομένα</th><th>Για ποιο σκοπό</th><th>Βάση</th></tr></thead>
     <tbody>
-      <tr><td><strong>Λογαριασμός:</strong> ονοματεπώνυμο, email, κωδικός (ποτέ ως απλό κείμενο· αποθηκεύεται με bcrypt σε μορφή που δεν μπορεί να μετατραπεί ξανά στον κωδικό), τύπος λογαριασμού (εργαζόμενος/εργοδότης), γλώσσα, ημερομηνία εγγραφής και τελευταίας σύνδεσης</td><td>Δημιουργία λογαριασμού, σύνδεση, αποστολή email, διαγραφή λογαριασμών που δεν χρησιμοποιούνται για μεγάλο διάστημα</td><td>(β)</td></tr>
-      <tr><td><strong>Κωδικοί επαλήθευσης:</strong> 6ψήφιοι κωδικοί που στέλνονται στο email σας κατά την εγγραφή και την επαναφορά κωδικού</td><td>Επιβεβαίωση ότι το email είναι δικό σας, επαναφορά κωδικού</td><td>(β), (στ) ασφάλεια</td></tr>
-      <tr><td><strong>Προφίλ εργαζομένου:</strong> ηλικία, υπηκοότητα, είδος εγγράφου ταυτότητας, άδεια εργασίας και άλλα έγγραφα, ειδικότητα και δεξιότητες, μέθοδοι και θέσεις συγκόλλησης, πιστοποιητικά (A1, VCA/SCC, EHIC κ.ά.), μηχανήματα, κατηγορίες διπλώματος οδήγησης, εμπειρία και ιστορικό εργασίας, γλώσσες, συστάσεις, διαθεσιμότητα, προτιμώμενες χώρες, διάθεση για μετακίνηση</td><td>Εμφάνιση του προφίλ στους εργοδότες στους οποίους κάνετε αίτηση· αν το ενεργοποιήσετε, εμφάνιση σε εργοδότες με αγγελίες που σας ταιριάζουν· δημιουργία βιογραφικού</td><td>(β)</td></tr>
-      <tr><td><strong>Φωτογραφία προφίλ</strong> (προαιρετική)</td><td>Εμφάνιση στο προφίλ σας προς τους εργοδότες</td><td>(α) η συγκατάθεσή σας</td></tr>
-      <tr><td><strong>Ρύθμιση «Ορατό προφίλ για εργοδότες»</strong></td><td>Αν είναι ενεργή, εργοδότες με αγγελίες που σας ταιριάζουν σας βλέπουν στις αντιστοιχίσεις και μπορούν να σας προσκαλέσουν. Στους νέους λογαριασμούς είναι απενεργοποιημένη.</td><td>(α) μπορείτε να την απενεργοποιήσετε όποτε θέλετε</td></tr>
-      <tr><td><strong>Προφίλ εταιρείας:</strong> επωνυμία, περιγραφή, κλάδος, χώρα, πόλη, έτος ίδρυσης, ιστότοπος, λογότυπο</td><td>Εμφάνιση στους εργαζόμενους μαζί με τις αγγελίες σας</td><td>(β)</td></tr>
+      <tr><td><strong>Λογαριασμός:</strong> ονοματεπώνυμο, email, κωδικός πρόσβασης (ποτέ ως απλό κείμενο· αποθηκεύεται με bcrypt σε μορφή που δεν μπορεί να μετατραπεί ξανά στον κωδικό πρόσβασης), τύπος λογαριασμού (εργαζόμενος/εργοδότης), γλώσσα, ημερομηνία εγγραφής και τελευταίας σύνδεσης</td><td>Δημιουργία λογαριασμού, σύνδεση, αποστολή email, διαγραφή λογαριασμών που δεν χρησιμοποιούνται για μεγάλο διάστημα</td><td>(β)</td></tr>
+      <tr><td><strong>Σύνδεση με Apple ή Google</strong> (προαιρετική): αν την επιλέξεις, η Apple ή η Google μας στέλνει ένα αναγνωριστικό του λογαριασμού σου, το email σου και το όνομά σου (η Apple στέλνει το όνομα μόνο την πρώτη φορά). Αν στην Apple επιλέξεις «Απόκρυψη email», βλέπουμε μόνο τη διεύθυνση προώθησης που δημιουργεί η Apple. Δεν λαμβάνουμε τον κωδικό πρόσβασής σου ή τις επαφές σου και δεν αποθηκεύουμε κλειδιά της Apple ή της Google.</td><td>Δημιουργία λογαριασμού και σύνδεση</td><td>(β)</td></tr>
+      <tr><td><strong>Κωδικοί επαλήθευσης:</strong> 6ψήφιοι κωδικοί που στέλνονται στο email σου κατά την εγγραφή και την επαναφορά κωδικού πρόσβασης</td><td>Επιβεβαίωση ότι το email είναι δικό σου, επαναφορά κωδικού πρόσβασης</td><td>(β), (στ) ασφάλεια</td></tr>
+      <tr><td><strong>Προφίλ εργαζομένου:</strong> ηλικία, υπηκοότητα, είδος εγγράφου ταυτότητας, άδεια εργασίας και άλλα έγγραφα, ειδικότητα και δεξιότητες, μέθοδοι συγκόλλησης, πιστοποιητικά (A1, VCA/SCC, EHIC κ.ά.) και, αν τις προσθέσεις, οι ημερομηνίες ισχύος τους, μηχανήματα, κατηγορίες διπλώματος οδήγησης, εμπειρία και ιστορικό εργασίας, γλώσσες, συστάσεις</td><td>Εμφάνιση του προφίλ στους εργοδότες στους οποίους κάνεις αίτηση· αν το ενεργοποιήσεις, εμφάνιση σε εργοδότες με αγγελίες που σου ταιριάζουν· δημιουργία βιογραφικού</td><td>(β)</td></tr>
+      <tr><td><strong>Φωτογραφία προφίλ</strong> (προαιρετική)</td><td>Εμφάνιση στο προφίλ σου προς τους εργοδότες</td><td>(α) η συγκατάθεσή σου</td></tr>
+      <tr><td><strong>Ρύθμιση «Ορατό προφίλ για εργοδότες»</strong></td><td>Αν είναι ενεργή, εργοδότες με αγγελίες που σου ταιριάζουν σε βλέπουν στις αντιστοιχίσεις και μπορούν να σε προσκαλέσουν. Στους νέους λογαριασμούς είναι απενεργοποιημένη.</td><td>(α) μπορείς να την απενεργοποιήσεις όποτε θέλεις</td></tr>
+      <tr><td><strong>Προφίλ εταιρείας:</strong> επωνυμία, περιγραφή, κλάδος, χώρα, πόλη, έτος ίδρυσης, ιστότοπος, λογότυπο</td><td>Εμφάνιση στους εργαζόμενους μαζί με τις αγγελίες σου</td><td>(β)</td></tr>
       <tr><td><strong>Αγγελίες:</strong> τίτλος, περιγραφή, τοποθεσία, αμοιβή, διάρκεια, βάρδια, απαιτούμενα προσόντα, διαμονή, φαγητό, παροχές</td><td>Δημοσίευση της αγγελίας και εμφάνιση σε κατάλληλους εργαζόμενους</td><td>(β)</td></tr>
-      <tr><td><strong>Αιτήσεις:</strong> σε ποια αγγελία, συνοδευτικό σημείωμα, κατάσταση (εστάλη, εγκρίθηκε, απορρίφθηκε, ανακλήθηκε), ημερομηνίες· αποθηκευμένες αγγελίες και προσκλήσεις</td><td>Διεκπεραίωση της διαδικασίας αιτήσεων</td><td>(β)</td></tr>
-      <tr><td><strong>Μηνύματα:</strong> η επικοινωνία εργοδότη και εργαζομένου μετά την έγκριση της αίτησης</td><td>Παράδοση μηνυμάτων. Δεν διαβάζουμε τα μηνύματά σας· τα εξετάζουμε μόνο όταν ένα μήνυμα αναφερθεί σε εμάς ή όταν το απαιτεί ο νόμος.</td><td>(β)· εξέταση αναφορών (στ) και (γ)</td></tr>
-      <tr><td><strong>Ώρες εργασίας:</strong> βάρδιες, ονόματα έργων, σημειώσεις, ρυθμίσεις αμοιβής και νομίσματος</td><td>Υπολογισμός ωρών και αποδοχών. Είναι ορατές μόνο σε εσάς.</td><td>(β)</td></tr>
-      <tr><td><strong>Ειδοποιήσεις:</strong> ειδοποιήσεις μέσα στην εφαρμογή, αναγνωριστικό ειδοποιήσεων της συσκευής (push token), προτίμηση για ειδοποιήσεις email</td><td>Ενημέρωση για νέες αιτήσεις, μηνύματα, αποφάσεις και προσκλήσεις. Ειδοποιήσεις στο τηλέφωνο στέλνονται μόνο αν το επιτρέψετε στη συσκευή σας. Τα <strong>email ασφαλείας</strong> (κωδικός σύνδεσης διαχειριστή, ειδοποίηση για σύνδεση από νέα συσκευή, email «ο κωδικός σας άλλαξε») αποστέλλονται για την προστασία του λογαριασμού σας ανεξάρτητα από την προτίμηση ειδοποιήσεων email.</td><td>(β)</td></tr>
+      <tr><td><strong>Αιτήσεις:</strong> σε ποια αγγελία, κατάσταση (εστάλη, εγκρίθηκε, απορρίφθηκε, ακυρώθηκε), ημερομηνίες· αποθηκευμένες αγγελίες και προσκλήσεις</td><td>Διεκπεραίωση της διαδικασίας αιτήσεων</td><td>(β)</td></tr>
+      <tr><td><strong>Μηνύματα:</strong> η επικοινωνία εργοδότη και εργαζομένου μετά την έγκριση της αίτησης</td><td>Παράδοση μηνυμάτων. Δεν διαβάζουμε τα μηνύματά σου· τα εξετάζουμε μόνο όταν ένα μήνυμα αναφερθεί σε εμάς ή όταν το απαιτεί ο νόμος.</td><td>(β)· εξέταση αναφορών (στ) και (γ)</td></tr>
+      <tr><td><strong>Ώρες εργασίας:</strong> βάρδιες, διαλείμματα, ονόματα έργων, σημειώσεις· η αμοιβή σου ανά ώρα, για νύχτα και για υπερωρίες, οι ώρες της σύμβασής σου και το νόμισμα. Αποθηκεύονται με τον λογαριασμό σου στον διακομιστή μας (Φρανκφούρτη) και τα βλέπεις μόνο εσύ.</td><td>Υπολογισμός ωρών και αποδοχών</td><td>(β)</td></tr>
+      <tr><td><strong>Ειδοποιήσεις:</strong> ειδοποιήσεις μέσα στην εφαρμογή, αναγνωριστικό ειδοποιήσεων της συσκευής (push token), προτίμηση για ειδοποιήσεις email</td><td>Ενημέρωση για νέες αιτήσεις, μηνύματα, αποφάσεις και προσκλήσεις. Ειδοποιήσεις στο τηλέφωνο στέλνονται μόνο αν το επιτρέψεις στη συσκευή σου. Τα <strong>email ασφαλείας</strong> (κωδικοί επαλήθευσης για εγγραφή, επαναφορά κωδικού πρόσβασης και σύνδεση διαχειριστή, ειδοποίηση για σύνδεση από νέα συσκευή, «ο κωδικός πρόσβασής σου άλλαξε», «ο λογαριασμός σου διαγράφηκε», προσθήκη σύνδεσης με Apple ή Google στον λογαριασμό σου, επιβεβαίωση του λογαριασμού με Apple ή Google με αφαίρεση του παλιού κωδικού πρόσβασης και προειδοποίηση για λογαριασμό που δεν χρησιμοποιείται) αποστέλλονται για την προστασία του λογαριασμού σου ανεξάρτητα από την προτίμηση ειδοποιήσεων email. Προς το παρόν δεν στέλνουμε άλλα ενημερωτικά email.</td><td>(β)</td></tr>
       <tr><td><strong>Αναφορές και αποκλεισμοί:</strong> ποιος ανέφερε τι (αγγελία, μήνυμα, χρήστη) και για ποιο λόγο, προαιρετική σημείωση, κατάσταση εξέτασης· ποιος απέκλεισε ποιον</td><td>Προστασία των χρηστών, εξέταση αναφορών, πρόληψη κατάχρησης</td><td>(στ) ασφάλεια· (γ) νομικές υποχρεώσεις (π.χ. Πράξη για τις Ψηφιακές Υπηρεσίες της ΕΕ)</td></tr>
       <tr><td><strong>Δεδομένα ασφάλειας και τεχνικά δεδομένα:</strong> τεχνικά αρχεία καταγραφής του παρόχου φιλοξενίας (διεύθυνση IP, ώρα, ζητούμενη διεύθυνση, μηνύματα σφάλματος)</td><td>Προστασία λογαριασμών, αποτροπή επιθέσεων, επίλυση σφαλμάτων</td><td>(στ)</td></tr>
-      <tr><td><strong>Μετρητές ορίου ρυθμού:</strong> η διεύθυνση IP και το αναγνωριστικό χρήστη σας, μαζί με τον αριθμό ενεργειών (π.χ. αποτυχημένες συνδέσεις, αιτήματα κωδικού, αποστολές μηνυμάτων), φυλάσσονται σε βραχύβιους μετρητές</td><td>Πρόληψη κατάχρησης και επιθέσεων εξαντλητικών δοκιμών. Οι μετρητές διαρκούν από λίγα λεπτά έως το πολύ 1 ημέρα και διαγράφονται αυτόματα όταν λήξουν.</td><td>(στ) ασφάλεια</td></tr>
-      <tr><td><strong>Γνωστές συσκευές:</strong> η σύνοψη (hash) του τυχαίου αναγνωριστικού συσκευής που δημιουργεί η εφαρμογή (όχι το ίδιο το αναγνωριστικό), το μοντέλο συσκευής, το λειτουργικό σύστημα, η πρώτη και η τελευταία ημερομηνία σύνδεσης. Δεν αποθηκεύεται διεύθυνση IP ούτε τοποθεσία.</td><td>Να σας ειδοποιούμε με email όταν γίνεται σύνδεση στον λογαριασμό σας από νέα συσκευή. Διαγράφεται όταν διαγράψετε τον λογαριασμό σας.</td><td>(στ) ασφάλεια</td></tr>
-      <tr><td><strong>Συνεδρίες:</strong> μια εγγραφή για κάθε σύνδεση (ημερομηνία σύνδεσης και τελευταίας χρήσης, σύνοψη του αναγνωριστικού συσκευής, push token αυτής της συσκευής). Δεν αποθηκεύεται διεύθυνση IP ούτε τοποθεσία.</td><td>Τερματισμός της συνεδρίας και στον διακομιστή όταν αποσυνδέεστε ή αλλάζετε/επαναφέρετε τον κωδικό· να μη φτάνουν ειδοποιήσεις μετά την αποσύνδεση.</td><td>(στ) ασφάλεια</td></tr>
-      <tr><td><strong>Έλεγχος διαρρεύσαντος κωδικού:</strong> κατά την εγγραφή, την επαναφορά και την αλλαγή κωδικού, μόνο οι πρώτοι 5 χαρακτήρες της σύνοψης SHA-1 του κωδικού αποστέλλονται στην υπηρεσία Have I Been Pwned (μέσω της υποδομής της Cloudflare). Ο κωδικός, το email και τα στοιχεία του λογαριασμού σας δεν αποστέλλονται. Σε εμάς δεν αποθηκεύεται τίποτα.</td><td>Αποφυγή χρήσης κωδικών που έχουν διαρρεύσει στο παρελθόν</td><td>(στ) ασφάλεια</td></tr>
-      <tr><td><strong>Αρχεία σφαλμάτων:</strong> τα σφάλματα του διακομιστή αποστέλλονται στο Sentry. Δεν αποστέλλονται το περιεχόμενο των αιτημάτων, το email, το όνομα, το κλειδί σύνδεσης και τα cookies· οι διευθύνσεις email μέσα στα μηνύματα σφάλματος αφαιρούνται· ο χρήστης επισημαίνεται μόνο με ένα τυχαίο αναγνωριστικό που δημιουργείται εκ νέου για κάθε σφάλμα και δεν συνδέεται με τον λογαριασμό σας.</td><td>Εντοπισμός και διόρθωση προβλημάτων</td><td>(στ)</td></tr>
-      <tr><td><strong>Email που μας στέλνετε</strong></td><td>Επίλυση του προβλήματος, απάντηση στο αίτημά σας</td><td>(β), (γ) αιτήματα δικαιωμάτων</td></tr>
+      <tr><td><strong>Μετρητές ορίου ρυθμού:</strong> η διεύθυνση IP και το αναγνωριστικό χρήστη σου, μαζί με τον αριθμό ενεργειών (π.χ. αποτυχημένες συνδέσεις, αιτήματα κωδικού επαλήθευσης, αποστολές μηνυμάτων), φυλάσσονται σε βραχύβιους μετρητές</td><td>Πρόληψη κατάχρησης και επιθέσεων εξαντλητικών δοκιμών. Οι μετρητές διαρκούν από λίγα λεπτά έως το πολύ 1 ημέρα και διαγράφονται αυτόματα όταν λήξουν.</td><td>(στ) ασφάλεια</td></tr>
+      <tr><td><strong>Γνωστές συσκευές:</strong> η σύνοψη (hash) του τυχαίου αναγνωριστικού συσκευής που δημιουργεί η εφαρμογή (όχι το ίδιο το αναγνωριστικό), το μοντέλο συσκευής, το λειτουργικό σύστημα, η πρώτη και η τελευταία ημερομηνία σύνδεσης. Δεν αποθηκεύεται διεύθυνση IP ούτε τοποθεσία.</td><td>Να σε ειδοποιούμε με email όταν γίνεται σύνδεση στον λογαριασμό σου από νέα συσκευή. Διαγράφεται όταν διαγράψεις τον λογαριασμό σου.</td><td>(στ) ασφάλεια</td></tr>
+      <tr><td><strong>Συνεδρίες:</strong> μια εγγραφή για κάθε σύνδεση (ημερομηνία σύνδεσης και τελευταίας χρήσης, σύνοψη του αναγνωριστικού συσκευής, push token αυτής της συσκευής). Δεν αποθηκεύεται διεύθυνση IP ούτε τοποθεσία.</td><td>Τερματισμός της συνεδρίας και στον διακομιστή όταν αποσυνδέεσαι ή αλλάζεις/επαναφέρεις τον κωδικό πρόσβασης· να μη φτάνουν ειδοποιήσεις μετά την αποσύνδεση.</td><td>(στ) ασφάλεια</td></tr>
+      <tr><td><strong>Έλεγχος διαρρεύσαντος κωδικού πρόσβασης:</strong> κατά την εγγραφή, την επαναφορά και την αλλαγή κωδικού πρόσβασης, μόνο οι πρώτοι 5 χαρακτήρες της σύνοψης SHA-1 του κωδικού πρόσβασης αποστέλλονται στην υπηρεσία Have I Been Pwned (μέσω της υποδομής της Cloudflare). Ο κωδικός πρόσβασης, το email και τα στοιχεία του λογαριασμού σου δεν αποστέλλονται. Σε εμάς δεν αποθηκεύεται τίποτα.</td><td>Αποφυγή χρήσης κωδικών πρόσβασης που έχουν διαρρεύσει στο παρελθόν</td><td>(στ) ασφάλεια</td></tr>
+      <tr><td><strong>Αναφορές σφαλμάτων και καταρρεύσεων:</strong> τα σφάλματα της εφαρμογής ή του διακομιστή αποστέλλονται στο Sentry. Η αναφορά της εφαρμογής περιέχει τεχνικές λεπτομέρειες του σφάλματος, στοιχεία κατάρρευσης ή παγώματος, το μοντέλο του τηλεφώνου, το λειτουργικό σύστημα, την έκδοση της εφαρμογής και ένα τυχαίο αναγνωριστικό που δημιουργείται στο τηλέφωνό σου και δεν συνδέεται με τον λογαριασμό σου. Δεν αποστέλλονται το όνομα, το email, τα μηνύματά σου, το περιεχόμενο των αιτημάτων, στιγμιότυπα ή καταγραφή οθόνης. Στις αναφορές του διακομιστή χρησιμοποιείται νέο τυχαίο αναγνωριστικό για κάθε σφάλμα και τα email μέσα στα μηνύματα σφάλματος αφαιρούνται.</td><td>Εντοπισμός και διόρθωση προβλημάτων</td><td>(στ)</td></tr>
+      <tr><td><strong>Email που μας στέλνεις</strong></td><td>Επίλυση του προβλήματος, απάντηση στο αίτημά σου</td><td>(β), (γ) αιτήματα δικαιωμάτων</td></tr>
     </tbody>
   </table>
   </div>
-  <p><strong>Μόνο στη συσκευή σας:</strong> το κλειδί σύνδεσης φυλάσσεται στον ασφαλή χώρο αποθήκευσης της συσκευής· η αντίστροφη μέτρηση επιστροφής στο σπίτι αποθηκεύεται μόνο στη συσκευή σας· τα PDF βιογραφικού και αναφοράς ωρών δημιουργούνται στη συσκευή σας. Αυτά δεν αποστέλλονται σε εμάς.</p>
-  <p><strong>Δεν ζητάμε ειδικές κατηγορίες δεδομένων.</strong> Δεν ζητάμε στοιχεία υγείας, θρησκείας, πολιτικών πεποιθήσεων κ.λπ.· παρακαλούμε μην τα γράφετε ούτε στα ελεύθερα πεδία κειμένου. Η υπηκοότητα και η άδεια εργασίας ζητούνται ώστε ο εργοδότης να κρίνει αν μπορεί να σας απασχολήσει νόμιμα· εσείς αποφασίζετε τι θα συμπληρώσετε.</p>
-  <p><strong>Καμία αυτοματοποιημένη απόφαση.</strong> Η «έξυπνη αντιστοίχιση» είναι ένας απλός κανόνας που ταξινομεί για τον εργοδότη κατάλληλους εργαζόμενους με βάση ειδικότητα, πιστοποιητικά, μηχανήματα και διπλώματα. Την απόφαση πρόσληψης την παίρνει πάντα ο εργοδότης· δεν λαμβάνεται αυτοματοποιημένη απόφαση που παράγει έννομα αποτελέσματα για εσάς.</p>
+  <p><strong>Μόνο στη συσκευή σου:</strong> το κλειδί σύνδεσης φυλάσσεται στον ασφαλή χώρο αποθήκευσης της συσκευής· η αντίστροφη μέτρηση επιστροφής στο σπίτι αποθηκεύεται μόνο στη συσκευή σου· τα PDF βιογραφικού και αναφοράς ωρών δημιουργούνται στη συσκευή σου. Αυτά δεν αποστέλλονται σε εμάς.</p>
+  <p><strong>Η ομάδα μου (εργοδότες):</strong> τα ονόματα, οι ημερομηνίες και οι ώρες εργασίας των ατόμων που προσθέτεις μένουν μόνο στο τηλέφωνό σου και δεν αποστέλλονται σε εμάς. Αν είναι ενεργό το αντίγραφο ασφαλείας του τηλεφώνου (iCloud ή Google), μπορεί να περιληφθούν σε αυτό. Εσύ αποφασίζεις πού θα στείλεις τα PDF και τους πίνακες που εξάγεις. Για τα στοιχεία αυτών των ατόμων που καταχωρίζεις, την ευθύνη απέναντί τους την έχεις εσύ.</p>
+  <p><strong>Δεν ζητάμε ειδικές κατηγορίες δεδομένων.</strong> Δεν ζητάμε στοιχεία υγείας, θρησκείας, πολιτικών πεποιθήσεων κ.λπ.· παρακαλούμε μην τα γράφεις ούτε στα ελεύθερα πεδία κειμένου. Η υπηκοότητα και η άδεια εργασίας ζητούνται ώστε ο εργοδότης να κρίνει αν μπορεί να σε απασχολήσει νόμιμα· εσύ αποφασίζεις τι θα συμπληρώσεις.</p>
+  <p><strong>Καμία αυτοματοποιημένη απόφαση.</strong> Η «έξυπνη αντιστοίχιση» είναι ένας απλός κανόνας που ταξινομεί για τον εργοδότη κατάλληλους εργαζόμενους με βάση ειδικότητα, πιστοποιητικά, μηχανήματα και διπλώματα. Την απόφαση πρόσληψης την παίρνει πάντα ο εργοδότης· δεν λαμβάνεται αυτοματοποιημένη απόφαση που παράγει έννομα αποτελέσματα για εσένα.</p>
 
-  <h2 id="el-4">4. Ποιος βλέπει τα δεδομένα σας</h2>
+  <h2 id="el-4">4. Ποιος βλέπει τα δεδομένα σου</h2>
   <ul>
-    <li><strong>Άλλοι χρήστες:</strong> Οι αγγελίες και τα προφίλ εταιρειών είναι ορατά στους χρήστες της εφαρμογής. Το προφίλ εργαζομένου το βλέπουν οι εργοδότες στους οποίους κάνετε αίτηση· αν είναι ενεργό το «Ορατό προφίλ για εργοδότες», και εργοδότες με αγγελίες που σας ταιριάζουν. Τα μηνύματα τα βλέπουν μόνο οι συνομιλητές. Με όποιον έχετε αποκλείσει ή σας έχει αποκλείσει, δεν βλέπετε ο ένας τις αγγελίες, τα προφίλ και τις αιτήσεις του άλλου και δεν μπορείτε να ανταλλάξετε μηνύματα.</li>
+    <li><strong>Άλλοι χρήστες:</strong> Οι αγγελίες και τα προφίλ εταιρειών είναι ορατά στους χρήστες της εφαρμογής. Το προφίλ εργαζομένου το βλέπουν οι εργοδότες στους οποίους κάνεις αίτηση· αν είναι ενεργό το «Ορατό προφίλ για εργοδότες», και εργοδότες με αγγελίες που σου ταιριάζουν. Τα μηνύματα τα βλέπουν μόνο οι συνομιλητές. Με όποιον έχεις αποκλείσει ή σε έχει αποκλείσει, δεν μπορείς να ανταλλάξεις μηνύματα και κανένας από τους δύο δεν βλέπει τις αγγελίες, τα προφίλ και τις αιτήσεις του άλλου.</li>
     <li><strong>Διαχειριστές του ExoJobs:</strong> Για υποστήριξη, εξέταση αναφορών και αναστολή λογαριασμών, μόνο στον βαθμό που χρειάζεται.</li>
     <li><strong>Πάροχοι υπηρεσιών:</strong> Όσοι αναφέρονται παρακάτω, μόνο για λογαριασμό μας και κατ' εντολή μας.</li>
     <li><strong>Δημόσιες αρχές:</strong> Μόνο όταν υπάρχει νομική υποχρέωση.</li>
   </ul>
-  <p>Δεν πουλάμε, δεν νοικιάζουμε και δεν μοιραζόμαστε τα δεδομένα σας για διαφημιστικούς σκοπούς.</p>
+  <p>Δεν πουλάμε, δεν νοικιάζουμε και δεν μοιραζόμαστε τα δεδομένα σου για διαφημιστικούς σκοπούς.</p>
 
   <h2 id="el-5">5. Πάροχοι υπηρεσιών και τοποθεσία τους</h2>
   <div class="table-scroll">
@@ -274,66 +280,68 @@
       <tr><td>Render</td><td>Διακομιστής της εφαρμογής (API)</td><td>Φρανκφούρτη, Γερμανία (ΕΕ)</td></tr>
       <tr><td>Cloudflare</td><td>Δίκτυο μπροστά από τον διακομιστή· τα αιτήματα της εφαρμογής περνούν από αυτό</td><td>Παγκόσμιο δίκτυο (ΗΠΑ)</td></tr>
       <tr><td>MongoDB Atlas</td><td>Βάση δεδομένων και ημερήσια αντίγραφα ασφαλείας</td><td>Φρανκφούρτη, Γερμανία (ΕΕ)</td></tr>
-      <tr><td>Sentry (Functional Software, Inc.)</td><td>Αρχεία σφαλμάτων του διακομιστή</td><td>Γερμανία (ΕΕ)· η εταιρεία εδρεύει στις ΗΠΑ</td></tr>
-      <tr><td>Have I Been Pwned</td><td>Έλεγχος διαρρεύσαντων κωδικών (μόνο οι πρώτοι 5 χαρακτήρες της σύνοψης)</td><td>Μέσω του δικτύου της Cloudflare</td></tr>
-      <tr><td>Resend</td><td>Αποστολή email (κωδικοί, ειδοποιήσεις, προειδοποιήσεις)</td><td>ΗΠΑ</td></tr>
-      <tr><td>Expo</td><td>Προώθηση ειδοποιήσεων στο τηλέφωνο</td><td>ΗΠΑ</td></tr>
+      <tr><td>Sentry (Functional Software, Inc.)</td><td>Αναφορές σφαλμάτων και καταρρεύσεων της εφαρμογής και του διακομιστή</td><td>Γερμανία (ΕΕ)· η εταιρεία εδρεύει στις ΗΠΑ</td></tr>
+      <tr><td>Have I Been Pwned</td><td>Έλεγχος διαρρεύσαντων κωδικών πρόσβασης (μόνο οι πρώτοι 5 χαρακτήρες της σύνοψης)</td><td>Μέσω του δικτύου της Cloudflare</td></tr>
+      <tr><td>Resend</td><td>Αποστολή email (κωδικοί επαλήθευσης και email ασφαλείας)</td><td>ΗΠΑ</td></tr>
+      <tr><td>Expo</td><td>Προώθηση ειδοποιήσεων και λήψη ενημερώσεων της εφαρμογής (κατά την ενημέρωση η Expo λαμβάνει τη διεύθυνση IP, την πλατφόρμα και την έκδοση)</td><td>ΗΠΑ</td></tr>
       <tr><td>Apple Push Notification service, Google Firebase Cloud Messaging</td><td>Παράδοση της ειδοποίησης σε iPhone ή Android</td><td>ΗΠΑ και άλλες χώρες</td></tr>
-      <tr><td>Porkbun</td><td>Οι διευθύνσεις email @exojobs.eu (όταν μας γράφετε)</td><td>ΗΠΑ</td></tr>
+      <tr><td>Apple, Google</td><td>Σύνδεση με τον λογαριασμό σου Apple ή Google, αν το επιλέξεις</td><td>ΗΠΑ και άλλες χώρες</td></tr>
+      <tr><td>Porkbun</td><td>Οι διευθύνσεις email @exojobs.eu (όταν μας γράφεις)</td><td>ΗΠΑ</td></tr>
       <tr><td>GitHub Pages</td><td>Φιλοξενία του παρόντος ιστότοπου</td><td>ΗΠΑ</td></tr>
     </tbody>
   </table>
   </div>
-  <p><strong>Διαβιβάσεις εκτός ΕΕ:</strong> Ορισμένοι από αυτούς τους παρόχους βρίσκονται στις ΗΠΑ ή μπορεί να έχουν πρόσβαση στα δεδομένα από χώρες εκτός ΕΕ. Για τις διαβιβάσεις αυτές βασιζόμαστε στο Πλαίσιο Προστασίας Δεδομένων ΕΕ-ΗΠΑ όταν ο πάροχος είναι πιστοποιημένος (άρθρο 45 ΓΚΠΔ) και, διαφορετικά, στις τυποποιημένες συμβατικές ρήτρες που έχει εγκρίνει η Ευρωπαϊκή Επιτροπή (άρθρο 46 ΓΚΠΔ). Και οι δύο λύσεις υπάρχουν ώστε τα δεδομένα σας να προστατεύονται και εκτός ΕΕ όπως μέσα στην ΕΕ.</p>
+  <p><strong>Διαβιβάσεις εκτός ΕΕ:</strong> Ορισμένοι από αυτούς τους παρόχους βρίσκονται στις ΗΠΑ ή μπορεί να έχουν πρόσβαση στα δεδομένα από χώρες εκτός ΕΕ. Για τις διαβιβάσεις αυτές βασιζόμαστε στο Πλαίσιο Προστασίας Δεδομένων ΕΕ-ΗΠΑ όταν ο πάροχος είναι πιστοποιημένος (άρθρο 45 ΓΚΠΔ) και, διαφορετικά, στις τυποποιημένες συμβατικές ρήτρες που έχει εγκρίνει η Ευρωπαϊκή Επιτροπή (άρθρο 46 ΓΚΠΔ). Και οι δύο λύσεις υπάρχουν ώστε τα δεδομένα σου να προστατεύονται και εκτός ΕΕ όπως μέσα στην ΕΕ.</p>
 
   <h2 id="el-6">6. Χρόνος διατήρησης</h2>
   <div class="table-scroll">
   <table>
     <thead><tr><th>Δεδομένα</th><th>Για πόσο</th></tr></thead>
     <tbody>
-      <tr><td>Λογαριασμός και όλα τα συνδεδεμένα δεδομένα</td><td>Μέχρι να διαγράψετε τον λογαριασμό. Με τη διαγραφή σβήνονται αμέσως.</td></tr>
-      <tr><td>Λογαριασμοί που δεν χρησιμοποιούνται</td><td>2 χρόνια μετά την τελευταία σύνδεση σας ειδοποιούμε με email· αν δεν συνδεθείτε μέσα σε 30 ημέρες, ο λογαριασμός και όλα τα δεδομένα του διαγράφονται.</td></tr>
+      <tr><td>Λογαριασμός και όλα τα συνδεδεμένα δεδομένα</td><td>Μέχρι να διαγράψεις τον λογαριασμό. Με τη διαγραφή σβήνονται αμέσως.</td></tr>
+      <tr><td>Λογαριασμοί που δεν χρησιμοποιούνται</td><td>2 χρόνια μετά την τελευταία σύνδεση σε ειδοποιούμε με email· αν δεν συνδεθείς μέσα σε 30 ημέρες, ο λογαριασμός και όλα τα δεδομένα του διαγράφονται.</td></tr>
       <tr><td>Ειδοποιήσεις</td><td>90 ημέρες</td></tr>
       <tr><td>Απορριφθείσες αιτήσεις</td><td>Διαγράφονται 6 μήνες μετά την απόρριψη.</td></tr>
-      <tr><td>Κλειστές αγγελίες</td><td>Διαγράφονται 12 μήνες μετά το κλείσιμο, μαζί με τις αιτήσεις, τις συνομιλίες και τις αποθηκεύσεις τους.</td></tr>
-      <tr><td>Αναφορές</td><td>Διαγράφονται 1 χρόνο μετά την υποβολή. Αν διαγράψετε τον λογαριασμό σας, οι αναφορές που κάνατε και οι αποκλεισμοί και προς τις δύο κατευθύνσεις διαγράφονται αμέσως· οι αναφορές για εσάς παραμένουν μέχρι να συμπληρωθεί 1 χρόνος.</td></tr>
+      <tr><td>Κλειστές αγγελίες</td><td>Διαγράφονται 12 μήνες μετά το κλείσιμο, μαζί με τις αιτήσεις, τις συνομιλίες και τις αποθηκεύσεις τους. Η αγγελία με ληγμένη προθεσμία αίτησης κλείνει αυτόματα.</td></tr>
+      <tr><td>Αναφορές</td><td>Διαγράφονται 1 χρόνο μετά την υποβολή. Αν διαγράψεις τον λογαριασμό σου, οι αναφορές που έκανες και οι αποκλεισμοί και προς τις δύο κατευθύνσεις διαγράφονται αμέσως· οι αναφορές για εσένα παραμένουν μέχρι να συμπληρωθεί 1 χρόνος.</td></tr>
       <tr><td>Κωδικοί επαλήθευσης</td><td>15 λεπτά· διαγράφονται αυτόματα όταν λήξουν.</td></tr>
       <tr><td>Μετρητές ορίου ρυθμού</td><td>Από λίγα λεπτά έως το πολύ 1 ημέρα· διαγράφονται αυτόματα όταν λήξουν.</td></tr>
-      <tr><td>Γνωστές συσκευές</td><td>Μέχρι να διαγράψετε τον λογαριασμό· διαγράφονται αμέσως μαζί του.</td></tr>
-      <tr><td>Συνεδρίες</td><td>90 ημέρες μετά την τελευταία χρήση. Με την αποσύνδεση η σύνοψη συσκευής και το push token διαγράφονται αμέσως· η υπόλοιπη εγγραφή διαγράφεται το αργότερο σε 90 ημέρες. Με τη διαγραφή του λογαριασμού, αμέσως.</td></tr>
+      <tr><td>Γνωστές συσκευές</td><td>Μέχρι να διαγράψεις τον λογαριασμό· διαγράφονται αμέσως μαζί του.</td></tr>
+      <tr><td>Συνεδρίες</td><td>90 ημέρες μετά την τελευταία χρήση. Με την αποσύνδεση, την αλλαγή ή επαναφορά του κωδικού πρόσβασης και την αναστολή λογαριασμού, η σύνοψη συσκευής και το push token διαγράφονται αμέσως· η υπόλοιπη εγγραφή διαγράφεται το αργότερο σε 90 ημέρες. Με τη διαγραφή του λογαριασμού, αμέσως.</td></tr>
+      <tr><td>Σύνδεση με Apple/Google</td><td>Μέχρι να διαγράψεις τον λογαριασμό. Η σύνοψη των χρησιμοποιημένων κλειδιών σύνδεσης διαγράφεται όταν λήξουν. Όταν διαγράφεις από iPhone λογαριασμό συνδεδεμένο με Apple, ζητείται επιβεβαίωση από την Apple και η άδεια της εφαρμογής ανακαλείται.</td></tr>
       <tr><td>Αρχεία σφαλμάτων (Sentry)</td><td>30 ημέρες (η διάρκεια του δωρεάν πακέτου του Sentry), και μετά διαγράφονται από το Sentry.</td></tr>
-      <tr><td>Αντίγραφα ασφαλείας της βάσης δεδομένων</td><td>Τα ημερήσια αντίγραφα φυλάσσονται στο MongoDB Atlas (Φρανκφούρτη) για 8 ημέρες. Τα δεδομένα που διαγράφετε αφαιρούνται και από τα αντίγραφα το αργότερο στο τέλος αυτής της περιόδου.</td></tr>
+      <tr><td>Αντίγραφα ασφαλείας της βάσης δεδομένων</td><td>Τα ημερήσια αντίγραφα φυλάσσονται στο MongoDB Atlas (Φρανκφούρτη) για 8 ημέρες. Τα δεδομένα που διαγράφεις αφαιρούνται και από τα αντίγραφα το αργότερο στο τέλος αυτής της περιόδου.</td></tr>
       <tr><td>Τεχνικά αρχεία του παρόχου φιλοξενίας</td><td>Για τη σύντομη περίοδο τήρησης του παρόχου.</td></tr>
-      <tr><td>Email που μας στέλνετε</td><td>Όσο χρειάζεται για να απαντήσουμε στο αίτημά σας και να μπορούμε να αποδείξουμε ότι απαντήσαμε.</td></tr>
+      <tr><td>Email που μας στέλνεις</td><td>Όσο χρειάζεται για να απαντήσουμε στο αίτημά σου και να μπορούμε να αποδείξουμε ότι απαντήσαμε.</td></tr>
     </tbody>
   </table>
   </div>
 
-  <h2 id="el-7">7. Τα δικαιώματά σας</h2>
-  <p>Σύμφωνα με τον ΓΚΠΔ έχετε τα εξής δικαιώματα:</p>
+  <h2 id="el-7">7. Τα δικαιώματά σου</h2>
+  <p>Σύμφωνα με τον ΓΚΠΔ έχεις τα εξής δικαιώματα:</p>
   <ul>
-    <li><strong>Πρόσβαση</strong> (άρθρο 15): να μάθετε ποια δεδομένα σας τηρούμε και να λάβετε αντίγραφο.</li>
-    <li><strong>Διόρθωση</strong> (άρθρο 16): να διορθώσετε ανακριβή δεδομένα. Τα περισσότερα τα διορθώνετε μόνοι σας επεξεργάζοντας το προφίλ στην εφαρμογή.</li>
-    <li><strong>Διαγραφή</strong> (άρθρο 17): να διαγράψετε τον λογαριασμό και τα δεδομένα σας. <a href="delete-account.html">Πώς γίνεται;</a></li>
-    <li><strong>Περιορισμός της επεξεργασίας</strong> (άρθρο 18): να ζητήσετε, για παράδειγμα όσο εξετάζεται μια ένστασή σας, τα δεδομένα σας να φυλάσσονται χωρίς να διαγραφούν αλλά και χωρίς να χρησιμοποιούνται.</li>
-    <li><strong>Φορητότητα</strong> (άρθρο 20): να λάβετε τα δεδομένα που μας δώσατε σε κοινό, μηχαναγνώσιμο μορφότυπο.</li>
-    <li><strong>Εναντίωση</strong> (άρθρο 21): να αντιταχθείτε σε επεξεργασία που βασίζεται σε έννομο συμφέρον.</li>
-    <li><strong>Ανάκληση συγκατάθεσης</strong> (άρθρο 7 παρ. 3): μπορείτε να αφαιρέσετε τη φωτογραφία σας ή να απενεργοποιήσετε το «Ορατό προφίλ για εργοδότες» όποτε θέλετε. Αν την ανακαλέσετε, η επεξεργασία που έγινε μέχρι τότε παραμένει νόμιμη.</li>
+    <li><strong>Πρόσβαση</strong> (άρθρο 15): να μάθεις ποια δεδομένα σου τηρούμε και να λάβεις αντίγραφο.</li>
+    <li><strong>Διόρθωση</strong> (άρθρο 16): να διορθώσεις ανακριβή δεδομένα. Τα περισσότερα τα διορθώνεις χωρίς τη βοήθειά μας, επεξεργάζοντας το προφίλ στην εφαρμογή.</li>
+    <li><strong>Διαγραφή</strong> (άρθρο 17): να διαγράψεις τον λογαριασμό και τα δεδομένα σου. <a href="delete-account.html">Πώς γίνεται;</a></li>
+    <li><strong>Περιορισμός της επεξεργασίας</strong> (άρθρο 18): να ζητήσεις, για παράδειγμα όσο εξετάζεται μια ένστασή σου, τα δεδομένα σου να φυλάσσονται χωρίς να διαγραφούν αλλά και χωρίς να χρησιμοποιούνται.</li>
+    <li><strong>Φορητότητα</strong> (άρθρο 20): να λάβεις τα δεδομένα που μας έδωσες σε κοινό, μηχαναγνώσιμο μορφότυπο.</li>
+    <li><strong>Εναντίωση</strong> (άρθρο 21): να αντιταχθείς σε επεξεργασία που βασίζεται σε έννομο συμφέρον.</li>
+    <li><strong>Ανάκληση συγκατάθεσης</strong> (άρθρο 7 παρ. 3): μπορείς να αφαιρέσεις τη φωτογραφία σου ή να απενεργοποιήσεις το «Ορατό προφίλ για εργοδότες» όποτε θέλεις. Αν την ανακαλέσεις, η επεξεργασία που έγινε μέχρι τότε παραμένει νόμιμη.</li>
   </ul>
-  <p>Για να ασκήσετε τα δικαιώματά σας, γράψτε από το email του λογαριασμού σας στο <a href="mailto:privacy@exojobs.eu">privacy@exojobs.eu</a>. Απαντάμε μέσα σε έναν μήνα· σε σύνθετα αιτήματα η προθεσμία μπορεί να παραταθεί κατά δύο ακόμη μήνες, με ενημέρωσή σας για τον λόγο. Μπορεί να ζητήσουμε πρόσθετα στοιχεία για να επιβεβαιώσουμε την ταυτότητά σας.</p>
-  <p><strong>Δικαίωμα καταγγελίας:</strong> Αν θεωρείτε ότι τα δεδομένα σας υποβάλλονται σε επεξεργασία κατά παράβαση του νόμου, μπορείτε να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα: Κηφισίας 1-3, 115 23 Αθήνα, <a href="https://www.dpa.gr" rel="noopener noreferrer">www.dpa.gr</a>. Μπορείτε επίσης να απευθυνθείτε στην αρχή προστασίας δεδομένων της χώρας όπου ζείτε, εργάζεστε ή όπου συνέβη το πρόβλημα. Αν μας γράψετε πρώτα, θα προσπαθήσουμε να λύσουμε το θέμα μαζί.</p>
+  <p>Για να ασκήσεις τα δικαιώματά σου, γράψε από το email του λογαριασμού σου στο <a href="mailto:privacy@exojobs.eu">privacy@exojobs.eu</a>. Απαντάμε μέσα σε έναν μήνα· σε σύνθετα αιτήματα η προθεσμία μπορεί να παραταθεί κατά δύο ακόμη μήνες, με ενημέρωσή σου για τον λόγο. Μπορεί να ζητήσουμε πρόσθετα στοιχεία για να επιβεβαιώσουμε την ταυτότητά σου.</p>
+  <p><strong>Δικαίωμα καταγγελίας:</strong> Αν θεωρείς ότι τα δεδομένα σου υποβάλλονται σε επεξεργασία κατά παράβαση του νόμου, μπορείς να υποβάλεις καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα: Κηφισίας 1-3, 115 23 Αθήνα, <a href="https://www.dpa.gr" rel="noopener noreferrer">www.dpa.gr</a>. Μπορείς επίσης να απευθυνθείς στην αρχή προστασίας δεδομένων της χώρας όπου ζεις, εργάζεσαι ή όπου συνέβη το πρόβλημα. Αν μας γράψεις πρώτα, θα προσπαθήσουμε να λύσουμε το θέμα μαζί.</p>
 
   <h2 id="el-8">8. Ασφάλεια</h2>
-  <p>Όλες οι συνδέσεις μεταξύ εφαρμογής και διακομιστή είναι κρυπτογραφημένες (HTTPS). Οι κωδικοί αποθηκεύονται σε μορφή που δεν μπορεί να μετατραπεί ξανά στον κωδικό (bcrypt). Το κλειδί σύνδεσης φυλάσσεται στον ασφαλή χώρο αποθήκευσης της συσκευής σας. Οι προσπάθειες σύνδεσης και εισαγωγής κωδικών είναι περιορισμένες. Κατά την εγγραφή, την επαναφορά και την αλλαγή κωδικού απορρίπτονται κωδικοί που έχουν διαρρεύσει. Όταν γίνεται σύνδεση στον λογαριασμό σας από νέα συσκευή, σας ειδοποιούμε με email. Όταν αποσυνδέεστε, η συνεδρία τερματίζεται και στον διακομιστή· όταν αλλάζετε τον κωδικό, τερματίζονται οι συνεδρίες σε όλες τις άλλες συσκευές. Η διαχειριστική πρόσβαση στα δεδομένα είναι περιορισμένη. Σε περίπτωση παραβίασης δεδομένων ενημερώνουμε, όπου απαιτείται, την Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα μέσα σε 72 ώρες και εσάς, αν υπάρχει υψηλός κίνδυνος.</p>
+  <p>Όλες οι συνδέσεις μεταξύ εφαρμογής και διακομιστή είναι κρυπτογραφημένες (HTTPS). Οι κωδικοί πρόσβασης αποθηκεύονται σε μορφή που δεν μπορεί να μετατραπεί ξανά στον κωδικό πρόσβασης (bcrypt). Το κλειδί σύνδεσης φυλάσσεται στον ασφαλή χώρο αποθήκευσης της συσκευής σου. Οι προσπάθειες σύνδεσης και εισαγωγής κωδικών επαλήθευσης είναι περιορισμένες. Κατά την εγγραφή, την επαναφορά και την αλλαγή κωδικού πρόσβασης απορρίπτονται κωδικοί πρόσβασης που έχουν διαρρεύσει. Όταν γίνεται σύνδεση στον λογαριασμό σου από νέα συσκευή, σε ειδοποιούμε με email. Όταν αποσυνδέεσαι, η συνεδρία τερματίζεται και στον διακομιστή· όταν αλλάζεις τον κωδικό πρόσβασης, τερματίζονται οι συνεδρίες σε όλες τις άλλες συσκευές. Η διαχειριστική πρόσβαση στα δεδομένα είναι περιορισμένη. Σε περίπτωση παραβίασης δεδομένων ενημερώνουμε, όπου απαιτείται, την Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα μέσα σε 72 ώρες και εσένα, αν υπάρχει υψηλός κίνδυνος.</p>
 
   <h2 id="el-9">9. Όριο ηλικίας</h2>
-  <p>Το ExoJobs απευθύνεται μόνο σε άτομα τουλάχιστον 18 ετών. Κατά την εγγραφή επιβεβαιώνετε ότι είστε τουλάχιστον 18 ετών. Αν διαπιστώσουμε ότι ένας λογαριασμός ανήκει σε ανήλικο, διαγράφουμε τον λογαριασμό και τα δεδομένα του.</p>
+  <p>Το ExoJobs απευθύνεται μόνο σε άτομα τουλάχιστον 18 ετών. Κατά την εγγραφή επιβεβαιώνεις ότι είσαι τουλάχιστον 18 ετών. Αν διαπιστώσουμε ότι ένας λογαριασμός ανήκει σε ανήλικο, διαγράφουμε τον λογαριασμό και τα δεδομένα του.</p>
 
   <h2 id="el-10">10. Ο παρών ιστότοπος</h2>
   <p>Ο ιστότοπος δεν χρησιμοποιεί cookies, δεν περιέχει εργαλεία ανάλυσης ή παρακολούθησης και δεν φορτώνει εξωτερικούς πόρους (γραμματοσειρές, σενάρια, εικόνες). Η επιλογή γλώσσας κρατιέται μόνο στη διεύθυνση της σελίδας (<code>?lang=</code>). Ο ιστότοπος φιλοξενείται στο GitHub Pages· το GitHub επεξεργάζεται τις διευθύνσεις IP των επισκεπτών στα τεχνικά του αρχεία για την ασφάλεια και τη λειτουργία του ιστότοπου.</p>
 
   <h2 id="el-11">11. Αλλαγές</h2>
-  <p>Όταν ενημερώνουμε την πολιτική, αλλάζουμε τη σελίδα αυτή και την ημερομηνία ισχύος παραπάνω. Για σημαντικές αλλαγές σας ενημερώνουμε στην εφαρμογή ή με email πριν τεθούν σε ισχύ.</p>
+  <p>Όταν ενημερώνουμε την πολιτική, αλλάζουμε τη σελίδα αυτή και την ημερομηνία ισχύος παραπάνω. Για σημαντικές αλλαγές σε ενημερώνουμε στην εφαρμογή ή με email πριν τεθούν σε ισχύ.</p>
 
   <h2 id="el-12">12. Επικοινωνία</h2>
   <p>Για κάθε ερώτηση σχετικά με το απόρρητο: <a href="mailto:privacy@exojobs.eu">privacy@exojobs.eu</a>. Για άλλα θέματα: <a href="mailto:support@exojobs.eu">support@exojobs.eu</a>.</p>
@@ -341,7 +349,7 @@
 
 <!-- ============================== ENGLISH ============================== -->
 <article class="card" data-l="en" lang="en">
-  <p class="meta">Effective date: 18 October 2026</p>
+  <p class="meta">Effective date: 26 November 2026</p>
 
   <nav class="toc" aria-label="Contents">
     <p>Contents</p>
@@ -381,28 +389,30 @@
     <thead><tr><th>Data</th><th>What for</th><th>Basis</th></tr></thead>
     <tbody>
       <tr><td><strong>Account:</strong> full name, email, password (never in plain text; stored with bcrypt in a form that cannot be turned back into the password), account type (worker/employer), language, sign-up and last sign-in date</td><td>Creating your account, signing in, sending emails, deleting accounts that have not been used for a long time</td><td>(b)</td></tr>
+      <tr><td><strong>Sign in with Apple or Google</strong> (optional): if you choose it, Apple or Google sends us an ID for your account, your email address and your name (Apple sends the name only the first time). If you choose "Hide My Email" with Apple, we only see the relay address Apple creates. We do not receive your password or contacts, and we do not store Apple or Google tokens.</td><td>Creating your account and signing in</td><td>(b)</td></tr>
       <tr><td><strong>Verification codes:</strong> 6-digit codes sent to your email at sign-up and for password resets</td><td>Confirming the email address is yours, resetting your password</td><td>(b), (f) security</td></tr>
-      <tr><td><strong>Worker profile:</strong> age, citizenship, type of identity document, work permit and other document details, trade and skills, welding methods and positions, certificates (A1, VCA/SCC, EHIC and others), machinery, driving licence classes, experience and work history, languages, reference, availability, preferred countries, willingness to travel</td><td>Showing your profile to employers you apply to; if you switch it on, letting employers with matching jobs find you; creating a CV</td><td>(b)</td></tr>
+      <tr><td><strong>Worker profile:</strong> age, citizenship, type of identity document, work permit and other document details, trade and skills, welding methods, certificates (A1, VCA/SCC, EHIC and others) and, if you add them, their expiry dates, machinery, driving licence classes, experience and work history, languages, reference</td><td>Showing your profile to employers you apply to; if you switch it on, letting employers with matching jobs find you; creating a CV</td><td>(b)</td></tr>
       <tr><td><strong>Profile photo</strong> (optional)</td><td>Showing it on your profile to employers</td><td>(a) your consent</td></tr>
       <tr><td><strong>"Visible to employers" setting</strong></td><td>When on, employers with jobs that match you see you in their matches and can invite you. It starts off for new accounts.</td><td>(a) you can switch it off at any time</td></tr>
       <tr><td><strong>Company profile:</strong> company name, description, industry, country, city, year founded, website, logo</td><td>Showing it to workers together with your jobs</td><td>(b)</td></tr>
       <tr><td><strong>Job listings:</strong> title, description, location, pay, duration, shift, requirements, accommodation, meals, benefits</td><td>Publishing the job and showing it to suitable workers</td><td>(b)</td></tr>
-      <tr><td><strong>Applications:</strong> which job, cover letter, status (sent, accepted, rejected, withdrawn), dates; saved jobs and invitations</td><td>Running the application process</td><td>(b)</td></tr>
+      <tr><td><strong>Applications:</strong> which job, status (sent, accepted, rejected, withdrawn), dates; saved jobs and invitations</td><td>Running the application process</td><td>(b)</td></tr>
       <tr><td><strong>Messages:</strong> conversations between employer and worker after an application is accepted</td><td>Delivering messages. We do not read your messages; we only look at a message when it is reported to us or when the law requires it.</td><td>(b); review of reports (f) and (c)</td></tr>
-      <tr><td><strong>Work hours:</strong> shifts, project names, notes, pay and currency settings</td><td>Calculating your hours and earnings. Only you can see them.</td><td>(b)</td></tr>
-      <tr><td><strong>Notifications:</strong> in-app notifications, your device's push token, your email notification preference</td><td>Telling you about new applications, messages, decisions and invitations. Phone notifications are only sent if you allow them on your phone. <strong>Security emails</strong> (admin sign-in code, new-device sign-in alert, "your password was changed" email) are sent to protect your account regardless of your email notification preference.</td><td>(b)</td></tr>
+      <tr><td><strong>Work hours:</strong> shifts, breaks, project names, notes; your hourly, night and overtime rates, contract hours and currency. They are stored with your account on our server (Frankfurt) and only you can see them.</td><td>Calculating your hours and earnings</td><td>(b)</td></tr>
+      <tr><td><strong>Notifications:</strong> in-app notifications, your device's push token, your email notification preference</td><td>Telling you about new applications, messages, decisions and invitations. Phone notifications are only sent if you allow them on your phone. <strong>Security emails</strong> (sign-up, password reset and admin sign-in codes, new-device sign-in alert, "your password was changed", "your account was deleted", Apple or Google sign-in added to your account, account verified with Apple or Google and the old password removed, and the unused-account warning) are sent to protect your account regardless of your email notification preference. At present we send no other notification emails.</td><td>(b)</td></tr>
       <tr><td><strong>Reports and blocks:</strong> who reported what (job, message, user) and why, an optional note, review status; who blocked whom</td><td>Keeping users safe, reviewing reports, preventing abuse</td><td>(f) safety; (c) legal obligations (e.g. the EU Digital Services Act)</td></tr>
       <tr><td><strong>Security and technical data:</strong> the hosting provider's technical logs (IP address, time, requested address, error messages)</td><td>Protecting accounts, stopping attacks, fixing errors</td><td>(f)</td></tr>
       <tr><td><strong>Rate-limit counters:</strong> your IP address and user ID, together with the number of actions taken (e.g. failed sign-ins, code requests, messages sent), kept in short-lived counters</td><td>Preventing abuse and brute-force attacks. Counters last from a few minutes up to 1 day at most and are deleted automatically when they expire.</td><td>(f) security</td></tr>
       <tr><td><strong>Known devices:</strong> a hash of the random device ID the app generates (not the ID itself), device model, operating system, first and last sign-in date. No IP address or location is stored.</td><td>Warning you by email when your account is signed in from a new device. Deleted when you delete your account.</td><td>(f) security</td></tr>
       <tr><td><strong>Sessions:</strong> a record for each sign-in (sign-in and last-use date, a hash of the device ID, this phone’s push token). No IP address or location is stored.</td><td>Ending the session on the server too when you log out or change/reset your password; no notifications after logging out.</td><td>(f) security</td></tr>
       <tr><td><strong>Leaked-password check:</strong> at sign-up, password reset and password change, only the first 5 characters of the password's SHA-1 hash are sent to the Have I Been Pwned service (through Cloudflare's infrastructure). Your password, email or account details are not sent. We store nothing about it.</td><td>Preventing the use of passwords that have been leaked before</td><td>(f) security</td></tr>
-      <tr><td><strong>Error reports:</strong> errors on the server are sent to Sentry. Request contents, email, name, sign-in key and cookies are not sent; email addresses in error messages are removed; the user is marked only with a random ID that is newly generated for every error and cannot be linked to your account.</td><td>Finding and fixing problems</td><td>(f)</td></tr>
+      <tr><td><strong>Error and crash reports:</strong> errors in the app or on the server are sent to Sentry. An app report contains technical details of the error, crash and freeze information, phone model, operating system, app version and a random ID created on your phone, which is not linked to your account. Your name, email, messages, request contents, screenshots and screen recordings are not sent. Server reports use a new random ID for every error, and email addresses in error texts are removed.</td><td>Finding and fixing problems</td><td>(f)</td></tr>
       <tr><td><strong>Emails you send us</strong></td><td>Solving your problem, answering your request</td><td>(b), (c) rights requests</td></tr>
     </tbody>
   </table>
   </div>
   <p><strong>Kept only on your phone:</strong> your sign-in key is stored in the phone's secure storage; the "home countdown" is stored only on your phone; CV and work report PDFs are created on your phone. None of this is sent to us.</p>
+  <p><strong>My team (employers):</strong> the names, dates and work hours of the people you add stay only on your phone and are not sent to us. If your phone backup (iCloud or Google) is on, they may be included in it. You decide where to send the PDFs and tables you export. You are responsible towards these people for the details you enter.</p>
   <p><strong>We do not ask for special categories of data.</strong> We do not ask about health, religion, political opinions and the like; please do not write them in free-text fields either. Citizenship and work permit details are asked so that an employer can tell whether they may legally employ you; you decide what to fill in.</p>
   <p><strong>No automated decisions.</strong> "Smart matching" is a simple rule that sorts suitable workers for an employer by trade, certificates, machinery and driving licences. The hiring decision is always made by the employer; no automated decision with legal effects on you is taken.</p>
 
@@ -423,11 +433,12 @@
       <tr><td>Render</td><td>The app's server (API)</td><td>Frankfurt, Germany (EU)</td></tr>
       <tr><td>Cloudflare</td><td>The network in front of the server; the app's requests pass through it</td><td>Global network (USA)</td></tr>
       <tr><td>MongoDB Atlas</td><td>Database and daily backups</td><td>Frankfurt, Germany (EU)</td></tr>
-      <tr><td>Sentry (Functional Software, Inc.)</td><td>Server error reports</td><td>Germany (EU); the company is US-based</td></tr>
+      <tr><td>Sentry (Functional Software, Inc.)</td><td>App and server error and crash reports</td><td>Germany (EU); the company is US-based</td></tr>
       <tr><td>Have I Been Pwned</td><td>Leaked-password check (only the first 5 characters of the hash)</td><td>Through Cloudflare's network</td></tr>
-      <tr><td>Resend</td><td>Sending emails (codes, notifications, warnings)</td><td>USA</td></tr>
-      <tr><td>Expo</td><td>Forwarding phone notifications</td><td>USA</td></tr>
+      <tr><td>Resend</td><td>Sending emails (verification codes and security emails)</td><td>USA</td></tr>
+      <tr><td>Expo</td><td>Forwarding phone notifications and delivering app updates (during an update Expo receives the IP address, platform and version)</td><td>USA</td></tr>
       <tr><td>Apple Push Notification service, Google Firebase Cloud Messaging</td><td>Delivering the notification to an iPhone or Android phone</td><td>USA and other countries</td></tr>
+      <tr><td>Apple, Google</td><td>Signing in with your Apple or Google account, if you choose to</td><td>USA and other countries</td></tr>
       <tr><td>Porkbun</td><td>Our @exojobs.eu email addresses (when you write to us)</td><td>USA</td></tr>
       <tr><td>GitHub Pages</td><td>Hosting this website</td><td>USA</td></tr>
     </tbody>
@@ -444,12 +455,13 @@
       <tr><td>Accounts that are not used</td><td>2 years after your last sign-in we warn you by email; if you do not sign in within 30 days, the account and all its data are deleted.</td></tr>
       <tr><td>Notifications</td><td>90 days</td></tr>
       <tr><td>Rejected applications</td><td>Deleted 6 months after the rejection.</td></tr>
-      <tr><td>Closed job listings</td><td>Deleted 12 months after closing, together with their applications, conversations and saved references.</td></tr>
+      <tr><td>Closed job listings</td><td>Deleted 12 months after closing, together with their applications, conversations and saved references. A job past its last day to apply is closed automatically.</td></tr>
       <tr><td>Reports</td><td>Deleted 1 year after they were made. If you delete your account, the reports you made and blocks in both directions are deleted at once; reports about you stay until their 1 year is over.</td></tr>
       <tr><td>Verification codes</td><td>15 minutes; deleted automatically when they expire.</td></tr>
       <tr><td>Rate-limit counters</td><td>From a few minutes up to 1 day at most; deleted automatically when they expire.</td></tr>
       <tr><td>Known devices</td><td>Until you delete your account; deleted at once with it.</td></tr>
-      <tr><td>Sessions</td><td>90 days after last use. On logout the device hash and push token are deleted at once; the remaining “ended” record is deleted within 90 days at most. Deleted at once with your account.</td></tr>
+      <tr><td>Sessions</td><td>90 days after last use. On logout, password change or reset, and account suspension, the device hash and push token are deleted at once; the remaining “ended” record is deleted within 90 days at most. Deleted at once with your account.</td></tr>
+      <tr><td>Apple/Google sign-in</td><td>Until you delete your account. A hash of used sign-in tokens is deleted when they expire. When you delete an Apple-linked account on an iPhone, Apple confirmation is asked and the app's Apple authorisation is revoked.</td></tr>
       <tr><td>Error reports (Sentry)</td><td>30 days (the period on Sentry's free plan), then deleted by Sentry.</td></tr>
       <tr><td>Database backups</td><td>Daily backups are kept in MongoDB Atlas (Frankfurt) for 8 days. Data you delete also disappears from the backups at the end of this period at the latest.</td></tr>
       <tr><td>The hosting provider's technical logs</td><td>For the provider's short log retention period.</td></tr>
